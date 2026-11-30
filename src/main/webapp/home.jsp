@@ -17,13 +17,13 @@
             </form>
             <form action="home/091" method="get">
                 <button class="exercise-card" type="submit">
-                    <span class="exercise-number">091</span>
+                    <span class="exercise-number">09.1</span>
                     <span class="exercise-label">Downloads</span>
                 </button>
             </form>
             <form action="home/092" method="get">
                 <button class="exercise-card" type="submit">
-                    <span class="exercise-number">092</span>
+                    <span class="exercise-number">09.2</span>
                     <span class="exercise-label">Shopping Cart</span>
                 </button>
             </form>
