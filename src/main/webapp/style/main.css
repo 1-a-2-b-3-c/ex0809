@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    background: #f3f6f7;
+    color: #183238;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.home-menu {
+    width: min(760px, calc(100% - 2rem));
+    text-align: center;
+}
+
+.home-menu h1 {
+    margin: 0 0 2rem;
+    color: teal;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.exercise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.exercise-grid form {
+    margin: 0;
+}
+
+.exercise-card {
+    width: 100%;
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    border: 0;
+    border-radius: 1rem;
+    background: teal;
+    color: white;
+    box-shadow: 0 0.4rem 1rem rgb(0 0 0 / 15%);
+    cursor: pointer;
+    font: inherit;
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.exercise-card:hover,
+.exercise-card:focus-visible {
+    background: #006666;
+    transform: translateY(-0.2rem);
+}
+
+.exercise-card:focus-visible {
+    outline: 3px solid #183238;
+    outline-offset: 3px;
+}
+
+.exercise-number {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+}
+
+.exercise-label {
+    font-size: 1rem;
+}
+
+@media (max-width: 600px) {
+    .exercise-grid {
+        grid-template-columns: minmax(0, 220px);
+        justify-content: center;
+    }
+}
